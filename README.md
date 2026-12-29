@@ -104,6 +104,27 @@ AI can help find and compare passages. It does not replace careful study, qualif
 
 Every file should match its source, but mistakes can happen in any digital copy. If you find one, please open an issue with the translation, the reference, and a link or photo of the correct reading.
 
+## Disclaimer: Project Gutenberg's King James Version
+
+Project Gutenberg also publishes a free copy of the King James Version: **[The Bible, King James Version, Complete (eBook #30)](https://www.gutenberg.org/ebooks/30)**.
+
+**That copy is not included in this repository, and it is not the source of [`KJV.csv`](data/KJV.csv).** It is linked for reference and comparison only. The two copies do not match exactly, so please do not treat them as interchangeable.
+
+All 31,102 verses were compared by script in December 2026:
+
+| Result | Verses |
+|---|---:|
+| Same text (ignoring paragraph marks, brackets, and apostrophe and æ style) | 29,737 |
+| Only spacing, hyphens, punctuation or capitals differ | 1,106 |
+| Psalm title is in `KJV.csv` but not in the Gutenberg copy | 116 |
+| Other word or spelling differences | 143 |
+
+- Most of the 143 differences are small, such as "cloke" and "cloak". A few change a word: in 2 Chronicles 19:10, `KJV.csv` has "their cities" and the Gutenberg copy has "your cities".
+- These differences have not been checked against a printed King James Bible. A difference does not show which copy is correct.
+- The Gutenberg copy does not mark the words the translators added, which `KJV.csv` shows in `[square brackets]`.
+
+Project Gutenberg lists its copy as public domain in the USA. If you live elsewhere, check the law in your country. Copies that keep the Project Gutenberg name are also covered by the [Project Gutenberg License](https://www.gutenberg.org/policy/license.html). This repository is not affiliated with or endorsed by Project Gutenberg.
+
 ## Contributing
 
 A new translation can be added if it:
