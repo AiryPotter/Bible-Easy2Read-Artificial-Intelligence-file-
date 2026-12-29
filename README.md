@@ -115,11 +115,22 @@ A new translation can be added if it:
 
 Corrections must bring a file closer to its source. Changes that "improve" or modernize the wording will not be accepted.
 
-## Related projects
+## Acknowledgements
 
-- [eBible.org](https://ebible.org/): downloads of many freely shared translations.
-- [AionianBible_DataFileStandard](https://github.com/Nainoia-Inc/AionianBible_DataFileStandard): a large collection with one verse per line. Aionian's edition is licensed CC BY 4.0, so credit is required.
-- [BibleNLP/ebible](https://github.com/BibleNLP/ebible): verse text prepared for language research. Licenses vary by translation.
+**Text sources.** The files in this repository were made from texts published by:
+
+- [eBible.org](https://ebible.org/): KJV, World English Bible and JPS 1917.
+- [Berean Bible](https://berean.bible/): Berean Standard Bible.
+
+**Projects that came before this one.** These two repositories already share Bible texts with one verse per line, and we gratefully credit their work:
+
+- [AionianBible_DataFileStandard](https://github.com/Nainoia-Inc/AionianBible_DataFileStandard) by Nainoia Inc: a large collection of translations with the reference on every line. Aionian's edition is licensed CC BY 4.0, so credit is required if you reuse it.
+- [ebible](https://github.com/BibleNLP/ebible) by BibleNLP: verse text in many languages, prepared for language research. Licenses vary by translation.
+
+No files were copied from these two projects, and listing them does not mean that they took part in or endorse this one.
+
+## Related project
+
 - [613 Mitzvot Master Index](https://github.com/AiryPotter/613-mitzvot-master-index): this project's companion guide to the 613 commandments of the Torah.
 
 ## License
